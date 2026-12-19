@@ -178,8 +178,11 @@ GET http://localhost:5000/api/health
 Screenshots have not been captured yet. Add images after running the app locally:
 
 - _Login & Register pages_
+![alt text](image-1.png)
 - _Dashboard overview & status distribution chart_
+![alt text](image-3.png)
 - _Applications list, search, filter, and form_
+![alt text](image-2.png)
 
 ## 13. Code0 AI Usage
 
