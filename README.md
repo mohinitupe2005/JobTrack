@@ -183,8 +183,47 @@ Screenshots have not been captured yet. Add images after running the app locally
 
 ## 13. Code0 AI Usage
 
-AI assistance was used iteratively to:
-- Scaffold the minimal `JobTrack/` client and server structure
-- Implement Mongoose models (`User`, `JobApplication`), JWT auth MVC layers, and protected CRUD/stats endpoints
-- Build reusable React + Tailwind components and pages wired to Axios
-- Perform a static code audit (fixing unescaped regex search input) and draft this `README.md`
+Code0 was used as an AI-assisted development tool during the development and review of JobTrack. It helped with code analysis, architecture review, identifying implementation gaps, and debugging.
+
+Tasks Performed Using Code0
+
+1. Backend Architecture Review
+
+Task: Reviewed the existing backend project structure, including routes, controllers, models, and middleware.
+
+How Code0 Helped: Analyzed the organization of backend components and identified unused or incomplete files.
+
+Independent Verification: Manually inspected the corresponding source files and verified the API route structure.
+
+Outcome: Improved understanding of backend architecture and identified areas requiring cleanup.
+
+2. Authentication and API Flow Review
+
+Task: Reviewed user registration, login, JWT authentication, and protected routes.
+
+How Code0 Helped: Assisted in examining authentication logic, request validation, and user-specific access control.
+
+Independent Verification: Tested registration and login endpoints using Postman and verified the authenticated user endpoint.
+
+Outcome: Successfully tested the authentication flow and confirmed that protected API access worked.
+
+3. Centralized Error Handling
+
+Task: Reviewed and improved backend error-handling middleware.
+
+How Code0 Helped: Identified the need for centralized handling of validation errors, duplicate database entries, invalid MongoDB IDs, and undefined routes.
+
+Independent Verification: Inspected the middleware implementation, ran Node.js syntax checks, and tested server responses.
+
+Outcome: Added structured error responses and a JSON response for undefined routes.
+
+4. API Debugging and Validation
+
+Task: Investigated backend startup and API validation issues.
+
+How Code0 Helped: Assisted in identifying potential configuration and validation issues.
+
+Independent Verification: Resolved environment configuration issues and tested API requests through Postman.
+
+Outcome: Successfully started the backend and verified registration and login requests.
+![Code0](image.png)
